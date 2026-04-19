@@ -1,6 +1,6 @@
 [package]
 name = "primitive_bounds"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT"
 description = "Traits representing primitive types (i32, usize, etc.) for use in generic bounds."
