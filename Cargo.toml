@@ -2,6 +2,8 @@
 name = "primitive_bounds"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+description = "Traits representing primitive types (i32, usize, etc.) for use in generic bounds."
 
 [dependencies]
 num-traits = "0.2.19"
